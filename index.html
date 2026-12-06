@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0b0e14" />
+    <meta name="description" content="Apex Rush — a simple endless highway racing game you can play in the browser." />
+    <title>Apex Rush — Endless Highway Racer</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game" aria-label="Racing game" role="img"></canvas>
+
+      <div class="hud" id="hud">
+        <div class="hud-item hud-left">
+          <span class="hud-value" id="hud-speed">0</span>
+          <span class="hud-unit">km/h</span>
+        </div>
+        <div class="hud-item hud-center">
+          <span class="hud-value" id="hud-score">0</span>
+          <span class="hud-unit">m</span>
+        </div>
+        <div class="hud-item hud-right">
+          <span class="hud-label">best</span>
+          <span class="hud-value small" id="hud-best">0</span>
+        </div>
+        <button class="icon-btn" id="btn-mute" type="button" aria-label="Toggle sound">🔊</button>
+      </div>
+
+      <div class="overlay" id="overlay">
+        <section class="panel" id="panel-menu">
+          <h1>APEX RUSH</h1>
+          <p class="tag">Endless highway racer</p>
+          <button class="btn" id="btn-start" type="button">Start race</button>
+          <p class="hint">← → or A / D to steer &middot; P to pause</p>
+        </section>
+
+        <section class="panel hidden" id="panel-over">
+          <h2>CRASHED</h2>
+          <p class="result"><span id="final-score">0</span> m</p>
+          <p class="tag">Best <span id="final-best">0</span> m</p>
+          <button class="btn" id="btn-retry" type="button">Race again</button>
+          <p class="hint">Press Space</p>
+        </section>
+
+        <section class="panel hidden" id="panel-pause">
+          <h2>PAUSED</h2>
+          <button class="btn" id="btn-resume" type="button">Resume</button>
+          <p class="hint">Press P</p>
+        </section>
+      </div>
+
+      <div class="touch" id="touch">
+        <button class="touch-btn" id="touch-left" type="button" aria-label="Steer left">◀</button>
+        <button class="touch-btn" id="touch-right" type="button" aria-label="Steer right">▶</button>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
